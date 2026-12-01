@@ -1,0 +1,1 @@
+Upload the portfolio image files into this folder. Keep filenames synchronized with the image paths referenced in index.html and assets/css/style.css.
